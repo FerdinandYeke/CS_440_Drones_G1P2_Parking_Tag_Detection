@@ -1,0 +1,13 @@
+train: ../train/images
+val: ../valid/images
+test: ../test/images
+
+nc: 1
+names: ['Tag']
+
+roboflow:
+  workspace: jaleah-beason-gim7r
+  project: tag-detection-tz18k
+  version: 1
+  license: CC BY 4.0
+  url: https://universe.roboflow.com/jaleah-beason-gim7r/tag-detection-tz18k/dataset/1
